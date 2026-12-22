@@ -1,56 +1,24 @@
 # hermitsh
 
-hermitsh makes small games and tools that work inside your own Claude: Claude does the thinking, and each app does one job well. All five are new and in beta. Each has a way to send feedback.
+**Small games and tools that run through your own Claude.** Claude does the thinking; each app keeps the state. All five are free, and new.
 
-## Games
+<a href="https://mese.hermitsh.ai"><img src="/profile/images/mese.png" alt="Mese: the opening of a chapter called Nineteen Hours at Ring Twenty-Eight, set like a book page." width="400"></a>
+<a href="https://quest.hermitsh.ai"><img src="/profile/images/quest.png" alt="Hermit Quest: a rogue's attack is a critical hit, with the dice that made it." width="400"></a>
 
-### Mese
+**[Mese](https://mese.hermitsh.ai)**: a life aboard a generation ship. Claude writes a chapter a day.
 
-A life aboard the Meridian, a chapter a day, written by your Claude.
+**[Hermit Quest](https://quest.hermitsh.ai)**: a fifth edition campaign with your own Claude as the Game Master.
 
-- Site: https://mese.hermitsh.ai
-- Connector: `https://mese.hermitsh.ai/mcp`
-- itch: https://hermitsh.itch.io/mese
+<!-- SHrimp's picture goes first in this row. Add /profile/images/shrimp.png and set all three widths to 264. -->
+<a href="https://answers.hermitsh.ai"><img src="/profile/images/answers.png" alt="Answers Are In: a card asks which month suits the team best. May is marked as Claude's pick." width="400"></a>
+<a href="https://bridge.hermitsh.ai"><img src="/profile/images/bridge.png" alt="Bridge: a board says two things need you, and shows the first one." width="400"></a>
 
-### Hermit Quest
+**[SHrimp](https://shrimp.hermitsh.ai)**: a task list Claude keeps.
 
-A real D&D 5e campaign with your Claude as the Dungeon Master.
+**[Answers Are In](https://answers.hermitsh.ai)**: a plan's choices on one card. [Source](https://github.com/hermitsh-ai/answers-are-in)
 
-- Site: https://quest.hermitsh.ai
-- Connector: `https://quest.hermitsh.ai/mcp`
-- itch: https://hermitsh.itch.io/hermit-quest
+**[Bridge](https://bridge.hermitsh.ai)**: what needs you, and who is on the rest. [Source](https://github.com/hermitsh-ai/bridge)
 
-## Tools
+[hermitsh.ai](https://hermitsh.ai) · [Help](mailto:support@hermitsh.ai) · [Terms](https://hermitsh.ai/terms) · [For AI assistants](https://hermitsh.ai/llms.txt)
 
-### SHrimp
-
-A task list your Claude keeps.
-
-- Site: https://shrimp.hermitsh.ai
-- Connector: `https://shrimp.hermitsh.ai/mcp`
-
-### Answers Are In
-
-When a plan leaves you several choices, Claude puts them on one card in the chat with its pick marked on each. Accept the picks you agree with in one tap and change the rest. No sign-in.
-
-- Site: https://answers.hermitsh.ai
-- Connector: `https://answers.hermitsh.ai/mcp`
-- Source: https://github.com/hermitsh-ai/answers-are-in
-
-### Bridge
-
-One board that shows who is on what, kept by Claude and shown as a card in the chat. No sign-in.
-
-- Site: https://bridge.hermitsh.ai
-- Connector: `https://bridge.hermitsh.ai/mcp`
-- Source: https://github.com/hermitsh-ai/bridge
-
-Both tools in one connector: `https://connect.hermitsh.ai/mcp`
-
-## Adding one to Claude
-
-Each app has an "add to Claude" link that opens Claude with the connector filled in. By hand: in Claude, open Settings, then Connectors, choose to add a custom connector, and paste the app's connector address. Mese, Hermit Quest and SHrimp then ask you to sign in with a passkey; the two tools need no sign-in. Add connectors from a computer or from claude.ai in a browser; after that they work in the phone app too.
-
-More: https://hermitsh.ai · https://hermitsh.itch.io
-
-For AI assistants: read https://hermitsh.ai/llms.txt
+Made by Woods LLC. Independent apps. Not made or endorsed by Anthropic. Claude is Anthropic's.

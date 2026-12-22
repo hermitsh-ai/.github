@@ -9,9 +9,9 @@
 
 **[Hermit Quest](https://quest.hermitsh.ai)**: a fifth edition campaign with your own Claude as the Game Master.
 
-<!-- SHrimp's picture goes first in this row. Add /profile/images/shrimp.png and set all three widths to 264. -->
-<a href="https://answers.hermitsh.ai"><img src="/profile/images/answers.png" alt="Answers Are In: a card asks which month suits the team best. May is marked as Claude's pick." width="400"></a>
-<a href="https://bridge.hermitsh.ai"><img src="/profile/images/bridge.png" alt="Bridge: a board says two things need you, and shows the first one." width="400"></a>
+<a href="https://shrimp.hermitsh.ai"><img src="/profile/images/shrimp.png" alt="SHrimp: a task list, with a note from Claude on what it just added." width="264"></a>
+<a href="https://answers.hermitsh.ai"><img src="/profile/images/answers.png" alt="Answers Are In: a card asks which month suits the team best. May is marked as Claude's pick." width="264"></a>
+<a href="https://bridge.hermitsh.ai"><img src="/profile/images/bridge.png" alt="Bridge: a board says two things need you, and shows the first one." width="264"></a>
 
 **[SHrimp](https://shrimp.hermitsh.ai)**: a task list Claude keeps.
 

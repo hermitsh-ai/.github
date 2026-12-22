@@ -1,6 +1,6 @@
 # hermitsh
 
-**Small games and tools that run through your own Claude.** Claude does the thinking; each app keeps the state. All five are free, and new.
+**Small games and tools that run through your own Claude.** Claude does the thinking. The games and the task list remember; the two tools don't. All five are free, and new.
 
 <a href="https://mese.hermitsh.ai"><img src="/profile/images/mese.png" alt="Mese: the opening of a chapter called Nineteen Hours at Ring Twenty-Eight, set like a book page." width="400"></a>
 <a href="https://quest.hermitsh.ai"><img src="/profile/images/quest.png" alt="Hermit Quest: a rogue's attack is a critical hit, with the dice that made it." width="400"></a>

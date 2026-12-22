@@ -2,16 +2,16 @@
 
 **Small games and tools that run through your own Claude.** Claude does the thinking. The games and the task list remember; the two tools don't. All five are free, and new.
 
-<a href="https://mese.hermitsh.ai"><img src="/profile/images/mese.png" alt="Mese: the opening of a chapter called Nineteen Hours at Ring Twenty-Eight, set like a book page." width="400"></a>
-<a href="https://quest.hermitsh.ai"><img src="/profile/images/quest.png" alt="Hermit Quest: a rogue's attack is a critical hit, with the dice that made it." width="400"></a>
+<a href="https://mese.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese.png" alt="Mese: the opening of a chapter called Nineteen Hours at Ring Twenty-Eight, set like a book page." width="400"></a>
+<a href="https://quest.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest.png" alt="Hermit Quest: a rogue's attack is a critical hit, with the dice that made it." width="400"></a>
 
 **[Mese](https://mese.hermitsh.ai)**: a life aboard a generation ship. Claude writes a chapter a day.
 
 **[Hermit Quest](https://quest.hermitsh.ai)**: a fifth edition campaign with your own Claude as the Game Master.
 
-<a href="https://shrimp.hermitsh.ai"><img src="/profile/images/shrimp.png" alt="SHrimp: a task list, with a note from Claude on what it just added." width="264"></a>
-<a href="https://answers.hermitsh.ai"><img src="/profile/images/answers.png" alt="Answers Are In: a card asks which month suits the team best. May is marked as Claude's pick." width="264"></a>
-<a href="https://bridge.hermitsh.ai"><img src="/profile/images/bridge.png" alt="Bridge: a board says two things need you, and shows the first one." width="264"></a>
+<a href="https://shrimp.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/shrimp.png" alt="SHrimp: a task list, with a note from Claude on what it just added." width="264"></a>
+<a href="https://answers.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers.png" alt="Answers Are In: a card asks which month suits the team best. May is marked as Claude's pick." width="264"></a>
+<a href="https://bridge.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge.png" alt="Bridge: a board says two things need you, and shows the first one." width="264"></a>
 
 **[SHrimp](https://shrimp.hermitsh.ai)**: a task list Claude keeps.
 

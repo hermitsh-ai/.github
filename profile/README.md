@@ -8,7 +8,7 @@
 
 <sub>**[Hermit Quest](https://quest.hermitsh.ai)**: say what you do. Real dice decide. [Play two turns](https://quest.hermitsh.ai/sample)</sub>
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-screen-1.png" alt="Mese: a chapter of Ines's story with a choice to make, the ship she lives on, and her health, mood, radiation and money." width="100%"></picture>
+<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-screen-2.png" alt="Mese: a chapter of Ines's story with a choice to make, the ship she lives on, and her health, mood, radiation and money." width="100%"></picture>
 
 <sub>**[Mese](https://mese.hermitsh.ai)**: a story that remembers what you chose. [Play chapter I](https://mese.hermitsh.ai/try)</sub>
 

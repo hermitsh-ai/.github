@@ -2,7 +2,7 @@
 
 **Five small, free apps for people who use Claude:** two games, a task list, and two tools for when Claude runs a lot of work for you. You need a Claude account. New and in beta. The pictures show made-up examples.
 
-<a href="https://mese.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-card-2.png" alt="Mese's card, with an example story: the ship, and a window with a plant, a lamp, somebody at the glass and a jar of coins. Under it, Ines's health, mood, radiation and money, and the start of chapter III, What Brenn signs." width="400"></a>
+<a href="https://mese.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-card-3.png" alt="Mese's card, with an example story: the ship, and a window with a plant, a lamp, somebody at the glass and a jar of chits. Under it, Ines's health, mood, radiation and money, and the start of chapter III, What Brenn signs." width="400"></a>
 <a href="https://quest.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-4.png" alt="Hermit Quest: a fighter's sword hits, with the dice for the attack and the damage, and the story goes on." width="400"></a>
 
 **[Mese](https://mese.hermitsh.ai)**: a story that remembers what you chose. A life aboard a generation ship: ask once a day, and Claude writes one chapter. [Play an example](https://mese.hermitsh.ai/try)

@@ -3,7 +3,7 @@
 **Small games and tools that run through your own Claude.** Claude does the thinking. The games and the task list remember; the two tools don't. All five are free, and new.
 
 <a href="https://mese.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese.png" alt="Mese: the opening of a chapter called Nineteen Hours at Ring Twenty-Eight, set like a book page." width="400"></a>
-<a href="https://quest.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-link-1.png" alt="Hermit Quest: a fifth edition campaign, run by your own Claude. Beside the words, a map of a made-up coast." width="400"></a>
+<a href="https://quest.hermitsh.ai"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-link-2.png" alt="Hermit Quest: a fifth edition campaign, run by your own Claude. Beside the words, a map of a made-up coast." width="400"></a>
 
 **[Mese](https://mese.hermitsh.ai)**: a life aboard a generation ship. Claude writes a chapter a day.
 

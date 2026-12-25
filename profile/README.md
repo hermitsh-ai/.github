@@ -1,23 +1,35 @@
-**Five free apps for your Claude chats.** You need a Claude account. New and in beta. The pictures show made-up examples.
+# Free tools and games for your Claude chats
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-phone-2.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-board-2.png" alt="Bridge's card in Claude, with made-up content: what needs you comes first." width="100%"></picture>
+Three tools, **[Bridge](https://bridge.hermitsh.ai/preview)**, **[Answers Are In](https://answers.hermitsh.ai/preview)** and **[SHrimp](https://shrimp.hermitsh.ai/sample)**, and two games, **[Hermit Quest](https://quest.hermitsh.ai/sample)** and **[Mese](https://mese.hermitsh.ai/try)**, all in beta. They need a Claude account; the samples don't. The pictures show made-up examples.
 
-<sub>**[Bridge](https://bridge.hermitsh.ai)**: ask the Claude chat that runs the work for its board. What needs you comes first. [Try it](https://bridge.hermitsh.ai/preview) · [Source](https://github.com/hermitsh-ai/bridge)</sub>
+<a href="https://bridge.hermitsh.ai/preview"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-phone-3-dark.webp"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-phone-3.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-board-3-dark.webp"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/bridge-board-3.webp" alt="A sample Bridge board for a booking site. Four things need you, first a sign-in due tomorrow. Then 16 being worked on, 6 waiting, 5 queued, 6 that run on their own and 35 done." width="100%"></picture></a>
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-table-1.png" alt="Hermit Quest in Claude. Sorrel climbs down to the caves with a lantern. She rolls 3, adds 5 and needs 13: she falls. What does Sorrel do? Three choices, or something else." width="100%"></picture>
+## Bridge
 
-<sub>**[Hermit Quest](https://quest.hermitsh.ai)**: say what you do. Real dice decide. [Play two turns](https://quest.hermitsh.ai/sample)</sub>
+A status board of what your Claude chat is running: what needs you first, then the rest. hermitsh gets the board Claude sends, and stores none of it.<br>
+[Try a Bridge board](https://bridge.hermitsh.ai/preview) · <a href="https://github.com/hermitsh-ai/bridge" aria-label="Code (MIT) of Bridge">Code (MIT)</a>
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/mese-screen-2.png" alt="Mese: a chapter of Ines's story with a choice to make, the ship she lives on, and her health, mood, radiation and money." width="100%"></picture>
+## Answers Are In
 
-<sub>**[Mese](https://mese.hermitsh.ai)**: a story that remembers what you chose. [Play chapter I](https://mese.hermitsh.ai/try)</sub>
+Claude's questions on one card, its picks marked. Change any, then send once.<br>
+[Try an Answers Are In card](https://answers.hermitsh.ai/preview) · <a href="https://github.com/hermitsh-ai/answers-are-in" aria-label="Code (MIT) of Answers Are In">Code (MIT)</a>
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-board-2.png" alt="The Answers Are In card: eight questions from four agents, with Claude's picks marked." width="100%"></picture>
+## SHrimp
 
-<sub>**[Answers Are In](https://answers.hermitsh.ai)**: your agents have questions. Answer them all on one card. [Try it](https://answers.hermitsh.ai/preview) · [Source](https://github.com/hermitsh-ai/answers-are-in)</sub>
+Tell Claude what's on your mind, in any chat, and it keeps your to-do list.<br>
+[Try a SHrimp list](https://shrimp.hermitsh.ai/sample)
 
-<picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/shrimp-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/shrimp-list-1.png" alt="SHrimp, with a made-up list: a house move on Friday has a list of its own, and Claude's line stands at the top." width="100%"></picture>
+## Hermit Quest
 
-<sub>**[SHrimp](https://shrimp.hermitsh.ai)**: tell Claude what's on your mind, in any chat, and it keeps your list. [Try it](https://shrimp.hermitsh.ai/sample)</sub>
+A fifth edition campaign with Claude as the Game Master. Say what you do; the dice decide.<br>
+[Play two turns of Hermit Quest](https://quest.hermitsh.ai/sample)
 
-<sub>[hermitsh.ai](https://hermitsh.ai) · [Help](mailto:support@hermitsh.ai) · [Terms](https://hermitsh.ai/terms) · [For AI assistants](https://hermitsh.ai/llms.txt)<br>Made by Woods LLC. Independent apps. Not made or endorsed by Anthropic. Claude is Anthropic's.</sub>
+<a href="https://quest.hermitsh.ai/sample"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-table-1.png" alt="A sample turn of Hermit Quest. Sorrel climbs down to the caves, rolls 3, adds 5, needs 13 and falls. A man's voice asks who is there. Three choices, or something else." width="100%"></picture></a>
+
+## Mese
+
+One life aboard a ship between the stars, a chapter a day. The story remembers what you chose.<br>
+[Play Mese's first chapter](https://mese.hermitsh.ai/try)
+
+Made by [hermitsh](https://hermitsh.ai) (Woods LLC). Independent apps. Not made or endorsed by Anthropic. Claude is Anthropic's.<br>
+[What each app keeps](https://hermitsh.ai/privacy) · [Terms](https://hermitsh.ai/terms) · [Write to support@hermitsh.ai](mailto:support@hermitsh.ai)

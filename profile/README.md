@@ -23,9 +23,9 @@ A fifth edition campaign, run by your own Claude.<br>
 
 ## Answers Are In
 
-<a href="https://answers.hermitsh.ai/preview"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-phone-2-dark.png"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-phone-2.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-1-dark.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-1.png" alt="The Answers Are In card, four of eight questions decided. Now: Which home page should the new site use? The home page with the calendar, marked Claude's pick, because it took fewer taps to book; or the one with the big photo." width="100%"></picture></a>
+<a href="https://answers.hermitsh.ai/preview"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-phone-3-dark.png"><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-phone-3.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-3-dark.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/answers-one-3.png" alt="The Answers Are In card: Booking site launch decisions, four answered, four open, and a button to use Claude's four picks. One of its questions: Which home page should the new site use? The home page with the calendar, marked Claude's pick, because it took fewer taps to book; the one with the big photo; or something else." width="100%"></picture></a>
 
-Claude's questions on one card, its picks marked. Change any, then send once.<br>
+Everything your Claude chat needs from you, on one card. Claude's picks are marked: change any, then send once.<br>
 [Try an Answers Are In card](https://answers.hermitsh.ai/preview) · <a href="https://github.com/hermitsh-ai/answers-are-in" aria-label="Code (MIT) of Answers Are In">Code (MIT)</a>
 
 ## Mese

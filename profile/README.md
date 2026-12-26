@@ -17,7 +17,8 @@ A status board of what your Claude chat is running: what needs you first, then t
 
 <a href="https://quest.hermitsh.ai/sample"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-7.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-table-2.png" alt="A sample turn of Hermit Quest. Sorrel climbs down to the caves. She needed 8 on the die and rolled 3: she falls. A man's voice asks who is there. Three choices, or something else." width="100%"></picture></a>
 
-A fifth edition campaign with Claude as the Game Master. Say what you do; the dice decide.<br>
+A fantasy adventure. You choose, dice decide.<br>
+A fifth edition campaign, run by your own Claude.<br>
 [Play two turns of Hermit Quest](https://quest.hermitsh.ai/sample)
 
 ## Answers Are In

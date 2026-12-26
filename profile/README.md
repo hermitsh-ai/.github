@@ -44,5 +44,5 @@ Tell Claude what's on your mind, in any chat, and it keeps your to-do list.<br>
 
 ## hermitsh
 
-[An independent studio](https://hermitsh.ai) (Woods LLC). Its apps are not made or endorsed by Anthropic. Claude is Anthropic's.<br>
+[An independent studio](https://hermitsh.ai). Its apps are not made or endorsed by Anthropic. Claude is Anthropic's.<br>
 [What each app keeps](https://hermitsh.ai/privacy) · [Terms](https://hermitsh.ai/terms) · [support@hermitsh.ai](mailto:support@hermitsh.ai)

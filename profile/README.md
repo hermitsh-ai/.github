@@ -15,7 +15,7 @@ A status board of what your Claude chat is running: what needs you first, then t
 
 ## Hermit Quest
 
-<a href="https://quest.hermitsh.ai/sample"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-6.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-table-1.png" alt="A sample turn of Hermit Quest. Sorrel climbs down to the caves, rolls 3, adds 5, needs 13 and falls. A man's voice asks who is there. Three choices, or something else." width="100%"></picture></a>
+<a href="https://quest.hermitsh.ai/sample"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-card-7.png"><img src="https://raw.githubusercontent.com/hermitsh-ai/.github/main/profile/images/quest-table-2.png" alt="A sample turn of Hermit Quest. Sorrel climbs down to the caves. She needed 8 on the die and rolled 3: she falls. A man's voice asks who is there. Three choices, or something else." width="100%"></picture></a>
 
 A fifth edition campaign with Claude as the Game Master. Say what you do; the dice decide.<br>
 [Play two turns of Hermit Quest](https://quest.hermitsh.ai/sample)
